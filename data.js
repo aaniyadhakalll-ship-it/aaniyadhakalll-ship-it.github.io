@@ -77,7 +77,7 @@ window.SITE = {
    "slug": "equity",
    "title": "Equity Research Data Aggregator",
    "kind": "Python tool",
-   "summary": "Pulls public financial data (EPS, P/E, income statements) for several companies into one Excel dashboard, and flags valuation outliers with threshold rules.",
+   "summary": "Consolidates financial data (EPS, P/E, income statements) for six sample companies into one Excel dashboard, and flags valuation outliers with threshold rules.",
    "tags": [
     "Python",
     "openpyxl",
@@ -90,7 +90,7 @@ window.SITE = {
    "slug": "access",
    "title": "Access Management & Compliance Audit",
    "kind": "Python tool",
-   "summary": "A role-based access control audit tool. It flags expired permissions, orphaned accounts and policy mismatches, then writes a monthly compliance report for regulatory audiences.",
+   "summary": "A role-based access audit tool. It runs six policy checks on 40 mock user accounts, rates each violation by severity and writes a compliance report with remediation priorities.",
    "tags": [
     "Python",
     "CSV",
