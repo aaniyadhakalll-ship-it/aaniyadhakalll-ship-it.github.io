@@ -173,6 +173,20 @@ window.SITE = {
     "Project management"
    ],
    "teaser": ""
+  },
+  {
+   "slug": "hum",
+   "title": "Hum: Prompt-to-Song Generator",
+   "kind": "Web app",
+   "summary": "Type any prompt, like \"study music\" or \"a pirate ship in a storm\", and Hum composes an original instrumental song and plays it in your browser. Say \"too distracting\" or \"slower\" and it rewrites the song. It runs entirely in the page, with no server or API keys.",
+   "tags": [
+    "JavaScript",
+    "Web Audio API",
+    "HTML",
+    "CSS",
+    "GitHub Pages"
+   ],
+   "teaser": "Runs in the browser"
   }
  ],
  "experience": [
