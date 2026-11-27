@@ -187,6 +187,20 @@ window.SITE = {
     "GitHub Pages"
    ],
    "teaser": "Runs in the browser"
+  },
+  {
+   "slug": "golden",
+   "title": "golden hour: Trivia Game",
+   "kind": "Web game",
+   "summary": "A rare-answer trivia game I designed and built: each prompt asks for an answer, and the rarer your answer, the more points you score. It has unlimited rounds, prompts that never repeat, typo-forgiving autocorrect and a dark city look from my own mood board.",
+   "tags": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Fuzzy matching",
+    "GitHub Pages"
+   ],
+   "teaser": "Rare answers score highest"
   }
  ],
  "experience": [
